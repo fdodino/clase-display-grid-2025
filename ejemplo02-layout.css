@@ -1,0 +1,33 @@
+/* Configuración para que no haya paddings ni margins */
+* {
+  box-sizing: border-box;
+  padding: 0;
+  margin: 0;
+  color: white;
+}
+
+div {
+  width: 100px;
+  height: 100px;
+}
+
+.main {
+  width: 100vw;
+  height: 100vh;
+}
+
+.header {
+  background-color: darkturquoise;
+}
+
+.sidebar {
+  background-color: orange;
+}
+
+.content {
+  background-color: yellowgreen;
+}
+
+.footer {
+  background-color: slateblue;
+}
